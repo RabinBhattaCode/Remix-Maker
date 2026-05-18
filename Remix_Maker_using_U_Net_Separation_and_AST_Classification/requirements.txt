@@ -1,0 +1,13 @@
+torch
+torchaudio
+torchinfo
+transformers
+numpy
+pandas
+matplotlib
+scipy
+librosa
+musdb
+mir_eval
+ipython
+jupyter
