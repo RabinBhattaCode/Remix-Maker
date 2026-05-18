@@ -1,5 +1,4 @@
-# Drum Replacement Coursework
-
+# Remix Maker using U-Net Separation and AST Classification
 This folder contains the report, notebooks and Python files for my drum replacement system.
 
 ## Start here
